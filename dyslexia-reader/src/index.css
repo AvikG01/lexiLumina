@@ -1,0 +1,147 @@
+/* =========================================================
+   LEXILUMINA — UNESCO Cognitive Literacy Engine (SDG 4)
+   Master Design System & Cognitive Accessibility Foundation
+   ========================================================= */
+
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('./fonts/OpenDyslexic-Regular.otf') format('opentype');
+  font-style: normal;
+  font-weight: normal;
+}
+
+:root {
+  /* Aerospace HUD & Deep Space Palette */
+  --bg-deep-space: #090d16;
+  --bg-space-dark: #0f172a;
+  --bg-glass-card: rgba(18, 26, 47, 0.75);
+  --bg-glass-card-hover: rgba(26, 38, 68, 0.85);
+  --bg-glass-dock: rgba(13, 20, 38, 0.88);
+  --bg-glass-modal: rgba(10, 16, 30, 0.95);
+
+  /* Borders & Specular Glows */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-glow-cyan: rgba(16, 224, 248, 0.35);
+  --border-glow-amber: rgba(251, 167, 35, 0.45);
+  --border-focus: #10e0f8;
+
+  /* Luminescent Accents */
+  --cyan-primary: #10e0f8;
+  --cyan-hover: #38e8fc;
+  --cyan-glow: 0 0 20px rgba(16, 224, 248, 0.35);
+  --amber-accent: #fba723;
+  --amber-hover: #ffb947;
+  --amber-glow: 0 0 22px rgba(251, 167, 35, 0.45);
+  --emerald-success: #1ec97e;
+  --rose-accent: #f04d9a;
+  --purple-accent: #9d5cf7;
+
+  /* Typography Colors */
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --text-inverse: #090d16;
+
+  /* Glassmorphism Specs */
+  --backdrop-blur: blur(16px);
+  --glass-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.55);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Active Word Highlight Glow */
+  --highlight-active-bg: rgba(251, 167, 35, 0.28);
+  --highlight-active-border: #fba723;
+  --highlight-active-text: #ffffff;
+  --highlight-glow: 0 0 16px rgba(251, 167, 35, 0.6);
+}
+
+/* Base Reset & Smooth Rendering */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-deep-space);
+  color: var(--text-main);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 15% 15%, rgba(16, 224, 248, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 80%, rgba(157, 92, 247, 0.07) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(251, 167, 35, 0.04) 0%, transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Custom Accessibility Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(9, 13, 22, 0.9);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 224, 248, 0.25);
+  border-radius: 5px;
+  border: 2px solid rgba(9, 13, 22, 0.9);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 224, 248, 0.5);
+}
+
+/* Focus Visibility for Cognitive Accessibility */
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--cyan-primary);
+  outline-offset: 2px;
+}
+
+/* Saccadic Bionic Reading Tokens */
+.bionic-lead {
+  font-weight: 800;
+  color: var(--cyan-primary);
+}
+
+/* High-Contrast Adaptations for Light Optical Tints (WCAG AAA) */
+.overlay-cream .bionic-lead,
+.overlay-soft-blue .bionic-lead,
+.overlay-rose .bionic-lead,
+.overlay-sage .bionic-lead,
+.overlay-peach .bionic-lead {
+  color: #09121d !important;
+  font-weight: 900 !important;
+}
+
+.overlay-cream .reading-ruler,
+.overlay-soft-blue .reading-ruler,
+.overlay-rose .reading-ruler,
+.overlay-sage .reading-ruler,
+.overlay-peach .reading-ruler {
+  background: rgba(2, 132, 199, 0.09) !important;
+  border-top: 2px solid #0284c7 !important;
+  border-bottom: 2px solid #0284c7 !important;
+  box-shadow: 0 0 16px rgba(2, 132, 199, 0.25) !important;
+}
+
+/* Keyframes */
+@keyframes pulseSubtle {
+  0% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.9; }
+}
+
+@keyframes laserShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes beaconGlow {
+  0%, 100% { box-shadow: 0 0 10px rgba(30, 201, 126, 0.4); }
+  50% { box-shadow: 0 0 20px rgba(30, 201, 126, 0.8); }
+}

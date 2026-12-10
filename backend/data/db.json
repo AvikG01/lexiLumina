@@ -1,0 +1,151 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "name": "Alex Mercer",
+      "email": "alex@unesco-literacy.org",
+      "password": "password123",
+      "role": "learner",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
+      "joinedAt": "2026-09-01T10:00:00.000Z",
+      "readingLevel": "Intermediate",
+      "bio": "Young adult reader improving comprehension and speed with dyslexic assistive tools."
+    },
+    {
+      "id": "usr_002",
+      "name": "Dr. Elena Rostova",
+      "email": "elena@unesco-literacy.org",
+      "password": "adminpassword",
+      "role": "admin",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Elena",
+      "joinedAt": "2026-08-15T08:30:00.000Z",
+      "readingLevel": "Advanced",
+      "bio": "UNESCO Inclusive Education Researcher & Dyslexia Cognitive Specialist."
+    }
+  ],
+  "settings": {
+    "usr_001": {
+      "fontFamily": "OpenDyslexic",
+      "fontSize": 22,
+      "letterSpacing": 2.5,
+      "lineHeight": 1.9,
+      "wordSpacing": 3,
+      "colorOverlay": "none",
+      "bionicReading": true,
+      "speechRate": 2,
+      "speechPitch": 0.6,
+      "speechVoice": "nl-NL",
+      "readingRuler": true,
+      "highContrast": false
+    },
+    "usr_002": {
+      "fontFamily": "OpenDyslexic",
+      "fontSize": 18,
+      "letterSpacing": 2,
+      "lineHeight": 1.8,
+      "wordSpacing": 2.5,
+      "colorOverlay": "soft-blue",
+      "bionicReading": false,
+      "speechRate": 1,
+      "speechPitch": 1,
+      "speechVoice": "en-US",
+      "readingRuler": false,
+      "highContrast": false
+    }
+  },
+  "articles": [
+    {
+      "id": "art_001",
+      "title": "Kennisinstituut: dyslexie komt niet door slecht onderwijs",
+      "language": "nl-NL",
+      "category": "Educational Research",
+      "difficulty": "Intermediate",
+      "estimatedReadingTime": "3 min",
+      "unescoTheme": "Inclusive Education & Cognitive Support",
+      "content": "Dat slecht onderwijs de oorzaak zou zijn van de problemen die dyslectische kinderen hebben met lezen, spellen en schrijven, is flauwekul. Dat zegt het Nederlands Kwaliteitsinstituut Dyslexie (NKD), dat de diagnostiek en behandeling van dyslexie bewaakt. Het instituut noemt de berichtgeving die een verband legt tussen slecht onderwijs en dyslexie kwalijk.\n\nVoor kinderen die ernstig dyslectisch zijn geldt dat onderwijs, zelfs van de hoogste kwaliteit, geen oplossing kan bieden, zegt Remco Reij van het NKD.\n\nVolgens het NKD hebben kinderen met dyslexie een neurobiologische stoornis, waarbij het taalgebied in de hersenen anders is aangelegd. Deze kinderen vinden het moeilijk om de combinatie te maken tussen letters en klanken.\n\nIn het AD zeggen drie hoogleraren dat onnodig veel kinderen worden gediagnosticeerd met dyslexie. Hoogleraar Anna Bosman van de Radboud Universiteit in Nijmegen concludeert dat dyslexie komt door slecht onderwijs. Er wordt gewoon te weinig geoefend, zegt ze.\n\nAan het feit dat dyslexie bestaat, twijfelt geen enkele zichzelf respecterende wetenschapper, zegt Reij van het kwaliteitsinstituut. Hij meent dat in het artikel dyslexie op een hoop wordt gegooid met andere leesproblemen.\n\nVia sociale media reageren veel mensen met dyslexie die niet begrijpen dat de aandoening wordt ontkend. Richard Kerkhof schrijft in een tweet aan de NOS: Als dyslect vind ik het kort door de bocht. Mijn ouders en ik hebben er alles aan gedaan, maar ik heb het nog steeds. Door te zeggen dat het niet bestaat doe je veel mensen te kort. Ik hoef geen medelijden of zo, maar dit is te makkelijk.",
+      "createdAt": "2026-10-01T09:00:00.000Z",
+      "author": "Nederlands Kwaliteitsinstituut Dyslexie"
+    },
+    {
+      "id": "art_002",
+      "title": "UNESCO Initiative: Global Accessible Digital Literacy for Neurodivergent Learners",
+      "language": "en-US",
+      "category": "Global Policy",
+      "difficulty": "Beginner",
+      "estimatedReadingTime": "4 min",
+      "unescoTheme": "SDG 4: Quality Inclusive Education for All",
+      "content": "Around ten to fifteen percent of global learners process written text differently due to neurodevelopmental variations such as dyslexia. UNESCO's global framework highlights assistive reading technology as an essential human right to foster equitable literacy.\n\nWhen text presentation is adapted with specialized typographic anatomy—such as heavy weighted baselines, enhanced inter-letter kerning, and synchronised audio-visual highlighting—reading comprehension speeds increase by up to forty percent.\n\nBy leveraging open-source speech synthesis, adaptive phonics, and customizable color tint filters, we empower every student to overcome perceptual hurdles and discover the joy of autonomous storytelling and scientific discovery.",
+      "createdAt": "2026-10-05T11:30:00.000Z",
+      "author": "UNESCO Global Education Coalition"
+    },
+    {
+      "id": "art_003",
+      "title": "The Wonders of the Coral Reef Ecosystem",
+      "language": "en-US",
+      "category": "Science & Nature",
+      "difficulty": "Easy",
+      "estimatedReadingTime": "2 min",
+      "unescoTheme": "Environmental Literacy & Wonder",
+      "content": "Coral reefs are often called the rainforests of the sea. They cover less than one percent of the ocean floor, yet they provide shelter for more than twenty-five percent of all marine species.\n\nTiny creatures called coral polyps build gigantic limestone structures over thousands of years. Fish, sea turtles, and colorful starfish rely on these vibrant underwater sanctuaries for food and protection.\n\nProtecting these marine nurseries helps preserve biodiversity and guarantees that our oceans remain healthy and full of wonder for generations to come.",
+      "createdAt": "2026-10-10T14:15:00.000Z",
+      "author": "Oceanic Discovery Foundation"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_101",
+      "userId": "usr_001",
+      "articleId": "art_001",
+      "durationSeconds": 142,
+      "wordsRead": 218,
+      "wpm": 92,
+      "completed": true,
+      "comprehensionScore": 85,
+      "timestamp": "2026-10-13T16:20:00.000Z"
+    },
+    {
+      "id": "ses_102",
+      "userId": "usr_001",
+      "articleId": "art_002",
+      "durationSeconds": 98,
+      "wordsRead": 136,
+      "wpm": 83,
+      "completed": true,
+      "comprehensionScore": 90,
+      "timestamp": "2026-10-14T03:45:00.000Z"
+    },
+    {
+      "id": "ses_1791939493572",
+      "userId": "usr_001",
+      "articleId": "art_002",
+      "durationSeconds": 80,
+      "wordsRead": 93,
+      "wpm": 70,
+      "completed": true,
+      "comprehensionScore": 92,
+      "timestamp": "2026-10-14T00:58:13.572Z"
+    },
+    {
+      "id": "ses_1791939548001",
+      "userId": "usr_001",
+      "articleId": "art_002",
+      "durationSeconds": 50,
+      "wordsRead": 93,
+      "wpm": 112,
+      "completed": true,
+      "comprehensionScore": 92,
+      "timestamp": "2026-10-14T00:59:08.001Z"
+    },
+    {
+      "id": "ses_1791940302526",
+      "userId": "usr_001",
+      "articleId": "art_001",
+      "durationSeconds": 120,
+      "wordsRead": 180,
+      "wpm": 90,
+      "completed": true,
+      "comprehensionScore": 95,
+      "timestamp": "2026-10-14T01:11:42.526Z"
+    }
+  ]
+}
